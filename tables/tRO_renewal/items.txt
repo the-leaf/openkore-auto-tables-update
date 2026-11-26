@@ -3414,6 +3414,7 @@
 5944#Bandit Hood#
 5946#Drama Clockwork#
 5966#Kardui Ear#
+5979#Costume Angel Fluttering#
 5980#Costume Classical Feather Hat#
 6000#Ashes of Darkness#
 6001#Essence of Fire#
@@ -3640,6 +3641,7 @@
 6362#Yellow Wish Point#
 6363#Lime Green Point#
 6377#Street Stall License#
+6379#Card Coin#
 6380#Mora Coin#
 6381#Field Shovel#
 6382#Urn#
@@ -7525,6 +7527,7 @@
 20144#Costume Ancient Elven Ear#
 20151#Costume Poison Spore Hat#
 20152#Costume Straw Rice Bag#
+20162#Costume Saharic Gladius#
 20163#Costume Lamb Hat#
 20166#Costume Hockey Mask#
 20167#Costume Devi Headphone#
@@ -7775,6 +7778,7 @@
 20756#Aegir Manteau#
 20761#Costume Happiness Wings#
 20762#Costume Great Devil Wing#
+20763#Costume Amistr Bag#
 20764#Costume Fallen Angel Wing#
 20765#Costume Archangel Wing#
 20773#Excelion Wing#
@@ -9236,6 +9240,10 @@
 24888#Witty Shadow Earring#
 24908#Savage Shadow Armor#
 24909#Savage Shadow Shoes#
+24910#Gale Shadow Earring#
+24911#Gale Shadow Pendant#
+24912#Crescive Shadow Armor#
+24913#Crescive Shadow Shoes#
 24952#Explosion Shadow Earring#
 24953#Explosion Shadow Pendant#
 25000#SP Absorption Stone (Upper)#
@@ -10582,6 +10590,7 @@
 31027#Costume Pretty Bear#
 31028#Costume Black Cat Hoodie#
 31030#Costume Tiger Face#
+31031#Costume Hanging Pope#
 31047#Costume First Love Cheeks#
 31051#Costume Happy Summer Cap#
 31053#Costume Drooping Eddga#
@@ -10736,6 +10745,7 @@
 31483#Costume Cat Ear Ribbon#
 31488#Costume MVP#
 31491#Costume Orange Tabby Cat#
+31494#Costume Volume Low Twin#
 31497#Costume Flowery Vision#
 31498#Costume Elephangel#
 31499#Costume Easter Egg Shell#
@@ -10758,6 +10768,7 @@
 31538#Costume Love Feeling#
 31545#Costume Eremes Scarf (Blue)#
 31547#Costume Mascot Poporing#
+31553#Costume Wing of Victory#
 31555#Costume Infantry Helmet (Upper)#
 31565#Costume Princess Ribbon Crown#
 31566#Costume Stole of Dominion#
@@ -11526,6 +11537,8 @@
 101499#Booster Pack (180)#
 101500#Booster Pack (210)#
 101501#Booster Pack (220)#
+101502#Booster Pack (240)#
+101503#Booster Pack (250)#
 101506#Fairy Tales Scroll#
 101507#Illusion Abyss Weapon 9 Refine Cube#
 101508#Illusion Abyss Weapon 11 Refine Cube#
@@ -11926,6 +11939,7 @@
 102810#[Event] Transformer(Banshee)#
 102811#[Event] Transformer(Poring)#
 102819#[Event] Transformer Scroll Box#
+102820#Costume Enchant Stone Box 34#
 102839#Baby Poring Scroll#
 102865#Red Rabbit Scroll#
 102866#Ancient Phantom's Spirit Card#
@@ -12428,6 +12442,8 @@
 108328#Range Mystical Pass Shadow Reform Box#
 108329#Magic Mystical Pass Shadow Reform Box#
 108330#Mystical Pass Shadow Exchange Package#
+108343#Guyak Pudding 7 Day#
+108344#Guyak Pudding 7 Day Bo#
 108360#Stone Coin Package I October 2026#
 108361#Stone Coin Package II October 2026#
 108362#Stone Coin Package III October 2026#
@@ -12452,6 +12468,22 @@
 108596#Varmundt Enchant Box (B)#
 108597#Varmundt Enchant Box (A)#
 108631##
+108675#Infinity Star Essence#
+108676#Let's Get Rich Minimi Selection Box#
+108677#LINE LET'S GET RICH Package I#
+108678#LINE LET'S GET RICH Package II#
+108679#Let's Get Rich Dice Selection Box#
+108682#Abyssal Skull Scroll#
+108683#[Event] Varmundt's'27 Refine Hammer#
+108684#Event] Deep Fang Serum#
+108685#[Event] Deep Catalyst#
+108686#[Event] Deep Core Essence#
+108687#Booster Pack (260)#
+108688#[Event] Orrivane Crown Refine Hammer#
+108689#Furious Weapon Orb (Magical)#
+108690#Furious Weapon Orb (Physical) #
+108691#2027 New Year Booster Promotion Package#
+108692#[Event] '27 Booster Invitation Box#
 200000#IDTest Cash#
 200049#Stone Coin Package I#
 200050#Stone Coin Package II#
@@ -12893,6 +12925,9 @@
 300995#Ragnarok Zero Global Card#
 300997#Midgard Card#
 300998#Issgard Card#
+301065#Riko Card#
+301066#Awaken Vera Card#
+301067#Auspicious Goat Card#
 310000#Sniper Stone II (Upper)#
 310001#Sniper Stone II (Middle)#
 310002#Sniper Stone II (Lower)#
@@ -14476,6 +14511,9 @@
 312804#Evil Vigor (Arch Mage)#
 312805#Good Vigor (Night Watch)#
 312806#Evil Vigor (Night Watch)#
+313059#Dragon Knight Stone (Garment)#
+313060#Imperial Guard Stone (Garment)#
+313061#Nightwatch Stone (Garment)#
 313067#Purple Star Footprint#
 313068#Yellow Star Footprint#
 313069#Red Star Footprint#
@@ -14718,6 +14756,8 @@
 315933#Ragnarok Festa INT (Triple)#
 315934#Ragnarok Festa DEX (Triple)#
 315935#Ragnarok Festa LUK (Triple)#
+315944#Dice Footprints#
+315945#2027 Booster Power Orb#
 400000#Whistle#
 400001#Victorious Wing Ears#
 400002#Victorious Wing Ears#
@@ -14957,6 +14997,7 @@
 400565#Costume Small Deviling Hat#
 400585#Costume Snowman Hat#
 400604#Costume Black Ribbon Beret#
+400608#Furious Crown (Windhawk)#
 400610#Furious Crown (Sky Emperor)#
 400628#Furious Crown (Dragon Knight)#
 400629#Furious Crown (Abyss Chaser)#
@@ -15024,6 +15065,7 @@
 400919#Costume Petal Hood#
 400920#Costume Blue Chick Hat#
 400947#Dragon Warrior Hat#
+400951#Costume Sodium Salt Hat#
 400953#Costume Summer Sunglasses#
 400959#Heroic Hairband (Meister)#
 400960#Heroic Hairband (Biolo)#
@@ -15157,6 +15199,7 @@
 410231#Costume Wonderland Tea Party#
 410236#Costume Birdcage Candle Holder#
 410237#[Not For Sale] Bell Pigeon#
+410238#Costume Adventurer Pope#
 410240#Costume God Rabbit#
 410241#Costume Ribbon Sweet Party#
 410245#Costume Brother's Keen Eyes#
@@ -15251,6 +15294,7 @@
 410609#Costume Nine-Tailed Fox#
 410615#Little Garden-LT#
 410616#Floating Ball-LT#
+410629#Costume Two Side Wing#
 410636#Costume Pilot Fish#
 410637#Costume Baby Shark Minimi#
 410643#Little Garden-LT#
@@ -15259,8 +15303,11 @@
 410664#Costume Giant Panda#
 410665#Costume Cons of Emoji#
 410680#Costume Angler Dream#
+410707#Costume Pitaya Ramen Stall#
 410719#Archangel Wing Ear#
 410765#Clown Smiling-LT#
+410776#Costume Riko Minimi#
+410777#Costume Vera Minimi#
 420000#Isabella Carrot#
 420002#Dullahan Mask#
 420003#CD in Mouth K#
@@ -15388,6 +15435,7 @@
 420300#Costume Sleek Half-Up (Brown)#
 420303#Costume Chaos Emerald#
 420304#Costume Night Sky of Lutie#
+420307#Costume Twin Wave Roll Hair#
 420319#Costume Card Board Box#
 420321#Costume Neon Half Long#
 420323#Charm of Anywhere#
@@ -15406,6 +15454,7 @@
 420351#Costume Farm House Clouds#
 420352#Costume Pool#
 420353#Costume Charisma Extension Twin#
+420354#Costume Candle Set#
 420357#Costume Baby Seal#
 420358#Costume Experimental Spirit#
 420360#Costume Bell Cat Hair#
@@ -15496,6 +15545,7 @@
 420930#Snow Aura-LT#
 420943#Adam's Apple In Mouth-LT#
 420978#Vicious Mind Aura-AD#
+421062#Costume Cold Rose Dice#
 430001#Costume Helm of Amon Ra#
 430003#[Not For Sale] Fancy Phantom Mask#
 430006#Wanderer's Sakkat#
@@ -16008,6 +16058,7 @@
 480146#Varmundt Flame Rune Manteau#
 480147#Varmund Death Rune Manteau#
 480148#Varmundt Ice Rune Manteau#
+480152#Costume Spoon Fork Set#
 480155#Costume National Flag#
 480158#Costume Lunatic Bag#
 480159#Snow Flower Manteau#
@@ -16022,6 +16073,7 @@
 480173#[Not for Sale] Subject Cape (Melee)#
 480174#Pirate Captain's Coat#
 480176#Costume Blue Rose Garden#
+480177#Costume Clutch Bouquet#
 480178#[Not for Sale]Sharel Manteau#
 480179#Light Darkness Wing#
 480180#[Not For Sale] Light Darkness Wing#
@@ -16233,6 +16285,7 @@
 480658#Costume Arcanum Corvus Corax#
 480659#Costume Popcorn Bucket (Potion)#
 480664#Costume Cursed Serpent#
+480665#Costume Tan Spear#
 480666#Costume Herosria Sword#
 480709#Hero Courage Cape-LT#
 480710#Hero Favor Cape-LT#
@@ -16265,11 +16318,16 @@
 480895#Costume Tuna Fishing#
 480900#Costume ROS 2026 Legendary Champion#
 480908#Ragnarok Stars 2026 Cape#
+480921#Costume Smokie Basket#
+480922#Costume Cat Flyingpan#
 480943#Fallen Warrior Manteau-AD#
 480946#Fallen Protect Manteau-LT#
 480947#Baby Shark Bag#
 480969#Green Storm Wing#
 480993#Scarlet Hero Manteau-LT#
+481019#Doram Mink Coat#
+481020#Revolver Red Cape-LT#
+481021#Baphomet Depth'27#
 490004#Attacker Booster Ring#
 490005#Elemental Booster Earring#
 490006#Defunct Booster Earring#
@@ -16772,6 +16830,10 @@
 491137#Furious Ring (Inquisitor)#
 491138#Furious Ring (Sky Emperor)#
 491139#Furious Ring (Soul Ascetic)#
+491144#Furious Ring (Windhawk)#
+491145#White Furious Ring (Sky Emperor)#
+491146#White Furious Ring (Soul Ascetic)#
+491147#Rasen Huuma's Orb-LT#
 500000#IDTest weapon#
 500001#Boosting Sword#
 500003#Light Blade#
@@ -17456,6 +17518,8 @@
 700075#[Not For Sale] Kakkung#
 700076#Muqaddas Kahassu#
 700079#Raid Human CrossBow#
+700100#Furious Storm Bow#
+700101#Furious Tornado Bow#
 700133#Orrivane Abyss Crossbow#
 700134#Orrivane Wind Bow#
 700135#Orrivane Wind Crossbow#
@@ -18419,6 +18483,9 @@
 1001489#Hyper Novice Stone (Garment)#
 1001549#Sonic Badge#
 1001598#[Event]Costume Ticket#
+1001603#Imperial Guard Stone (Garment)#
+1001604#Dragon Knight Stone (Garment)#
+1001605#Nightwatch Stone (Garment)#
 1001617#Purple Star Footprint (Garment)#
 1001650#Yellow Star Footprint (Garment)#
 1001651#Red Star Footprint (Garment)#
@@ -18699,6 +18766,17 @@
 1003369#Red Depth#
 1003370#White Depth#
 1003371#Black Depth#
+1003382#Dice Foot Robe#
+1003383#Mables Coin#
+1003384#Baphomet'27 Guarantee Stone III#
+1003385#Baphomet'27 Guarantee Stone II#
+1003386#Baphomet'27 Guarantee Stone#
+1003387#[Event] เหรียญเป่ายิงฉุบ#
+1003388#[Event] Challenge Coin#
+1003389#[Event] ขนมะแม'27#
+1003390#[Event] Key of Depth#
+1003391#[Event] โคมแพะปีใหม่#
+1003392#[Event] Level 260 Gift'27 Ticket#
 1100000#IDTest heal#
 1100003#Concentrated Red Syrup Potion#
 1100004#Concentrated Blue Syrup Potion#
