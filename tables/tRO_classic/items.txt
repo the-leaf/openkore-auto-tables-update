@@ -9802,6 +9802,10 @@
 108640#Protection Package#
 108641#Zodiac Option Box#
 108650#RCC MVP Card Selection#
+108676#Let's Get Rich Minimi Selection Box#
+108677#LINE LET'S GET RICH Package I#
+108678#LINE LET'S GET RICH Package II#
+108679#Let's Get Rich Dice Selection Box#
 200000#IDTest Cash#
 200049#Stone Coin Package I#
 200050#Stone Coin Package II#
@@ -9877,6 +9881,8 @@
 300786#Pisces Gem#
 300834#Baby Shark Card#
 300835#Shark Family Card#
+301065#Riko Card#
+301066#Awaken Vera Card#
 310000#Sniper Stone II (Upper)#
 310001#Sniper Stone II (Middle)#
 310002#Sniper Stone II (Lower)#
@@ -9974,6 +9980,7 @@
 315719#Virgo Gem#
 315764#Libra Gem#
 315942#Scorpio Gem#
+315944#Dice Footprints#
 400020#Costume Beachball#
 400023#Drooping Thanatos's Dolor#
 400043#Fallen Angel Hairband#
@@ -10324,6 +10331,8 @@
 410637#Costume Baby Shark Minimi#
 410665#Costume Cons of Emoji#
 410752#Cherub Coronet#
+410776#Costume Riko Minimi#
+410777#Costume Vera Minimi#
 420003#CD In Mouth#
 420005#Feeling of Love#
 420010#Costume Cons of Darkness#
@@ -10456,6 +10465,7 @@
 420798#Costume Azure Flame Muffler#
 420887#Costume: Feather Hair#
 420940#Charm Of Leafwind#
+421062#Costume Cold Rose Dice#
 430001#Costume Helm of Amon Ra#
 430003#[NFS] Fancy Phantom Mask#
 430006#Wanderer's Sakkat#
@@ -11349,6 +11359,8 @@
 1003308#Ancient Guarantee Enchant Ticket#
 1003311#5th Anniv God Hammer#
 1003312#5th Anniv God Furnace#
+1003382#Dice Footprints (Garment)#
+1003383#Marbles Coin#
 1100000#IDTest heal#
 1100011#Monster Bread#
 1100023#Violet Potion#
