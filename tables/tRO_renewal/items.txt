@@ -7508,6 +7508,7 @@
 20069#Costume Gryphon Hairband#
 20071#Costume Baby Wolf In Mouth#
 20076#Costume Idun Wing Ears#
+20079#Costume Love Dad Angel Wing#
 20092#Costume Sales Banner#
 20099#Costume Ljosalfar#
 20102#Costume Horse King#
@@ -9244,6 +9245,8 @@
 24911#Gale Shadow Pendant#
 24912#Crescive Shadow Armor#
 24913#Crescive Shadow Shoes#
+24940#Explosive Shadow Earring#
+24941#Explosive Shadow Pendant#
 24952#Explosion Shadow Earring#
 24953#Explosion Shadow Pendant#
 25000#SP Absorption Stone (Upper)#
@@ -11652,6 +11655,9 @@
 101913#Venom Rune 5 ea Box#
 101914#Soul Rune 5 ea Box#
 101918#Punishment Scroll#
+101919#EXP Shadow Selection Box#
+101920#EXP Shadow Weapon Box#
+101921#EXP Shadow Shield Box#
 101927#1st Anniversary Scroll#
 101947#[Achievement] Bubble Gum#
 101948#[Achievement] Bubble Gum 10 ea Box#
@@ -12475,7 +12481,7 @@
 108679#Let's Get Rich Dice Selection Box#
 108682#Abyssal Skull Scroll#
 108683#[Event] Varmundt's'27 Refine Hammer#
-108684#Event] Deep Fang Serum#
+108684#[Event] Deep Fang Serum#
 108685#[Event] Deep Catalyst#
 108686#[Event] Deep Core Essence#
 108687#Booster Pack (260)#
@@ -12484,6 +12490,14 @@
 108690#Furious Weapon Orb (Physical) #
 108691#2027 New Year Booster Promotion Package#
 108692#[Event] '27 Booster Invitation Box#
+108764#Razer Gold Pin Top Up Box II#
+108765#Orrivane Crown Random Option Box#
+108798#Spend Promotion Box 4#
+108802#Santa Big Bag Scroll#
+108809#Destiny Large Bag#
+108810#Destiny Medium Bag#
+108811#Destiny Small Bag#
+108812#Mystical Pass Shadow Refine Hammer#
 200000#IDTest Cash#
 200049#Stone Coin Package I#
 200050#Stone Coin Package II#
@@ -15007,6 +15021,8 @@
 400662#Furious Crown (Elemental Master)#
 400663#Furious Crown (Soul Ascetic)#
 400664#Costume Drooping Fei-Chai#
+400674#Furious Crown (Biolo)#
+400675#Furious Crown (Hyper Novice)#
 400683#Costume Bell Flower#
 400692#Costume Gold Paeonia#
 400693#Costume Red Paeonia#
@@ -15308,6 +15324,9 @@
 410765#Clown Smiling-LT#
 410776#Costume Riko Minimi#
 410777#Costume Vera Minimi#
+410798#Wishing Tree-LT#
+410799#Eye of Necromancer-LT#
+410800#Ear of Abyss-LT#
 420000#Isabella Carrot#
 420002#Dullahan Mask#
 420003#CD in Mouth K#
@@ -15546,6 +15565,7 @@
 420943#Adam's Apple In Mouth-LT#
 420978#Vicious Mind Aura-AD#
 421062#Costume Cold Rose Dice#
+421081#Baphomet Depth'27 Hankie#
 430001#Costume Helm of Amon Ra#
 430003#[Not For Sale] Fancy Phantom Mask#
 430006#Wanderer's Sakkat#
@@ -15779,6 +15799,7 @@
 450590#Re-Dim Glacier Robe of Sirius#
 450591#Re-Dim Glacier Robe of Vega#
 450592#Re-Dim Glacier Armor of Regulus#
+450612#[Event] Broken Armor#
 460003#Feather Shield#
 460004#Illusion Shield I#
 460005#Magic Absorber#
@@ -15848,6 +15869,8 @@
 460186#Laser Gem Shield#
 460188#Soul Talisman Shield#
 460189#Soul Talisman Shield-LT#
+460191#Fluffy Powder Shield#
+460192#Fluffy Powder Shield-LT#
 470000#Attacker Booster Greaves#
 470001#Elemental Booster Shoes#
 470002#Defunct Booster Shoes#
@@ -15989,6 +16012,7 @@
 470327#Thanos Boots (Magic)#
 470328#Thanos Boots (Fighter)#
 470330#Santa Red Boots#
+470417#Fierce Boots#
 470424#Aladdin Shoes#
 470442#Ayothaya Adventurer's Boots#
 470456#Ayothaya Adventurer's Boots-LT#
@@ -16308,6 +16332,7 @@
 480820#Costume Daddy Shark Bag#
 480821#Costume Grandma Shark Bag#
 480822#Costume Grandpa Shark Bag#
+480830#Evil Soul Twin Blades#
 480863#Costume Panda Bamboo#
 480865#Costume Window of Contemplation#
 480866#Costume ROS 2026 Champion Radiance#
@@ -16315,6 +16340,7 @@
 480868#Costume ROS 2026 Shining Radiance#
 480876#Kumamon Doll#
 480879#Costume Wings of Arrogant Thanatos#
+480894#Black Smoke Cloak#
 480895#Costume Tuna Fishing#
 480900#Costume ROS 2026 Legendary Champion#
 480908#Ragnarok Stars 2026 Cape#
@@ -16732,6 +16758,7 @@
 490807#Ring of Evil (Cardinal)#
 490808#Ring of Good (Windhawk)#
 490809#Nebula Pendant-LT#
+490810#Colourful Ring#
 490812#Ring of Evil (Dragon Knight)#
 490813#Ring of Good (Imperial Guard)#
 490814#Ring of Evil (Troubadour & Trouvere)#
@@ -16834,6 +16861,9 @@
 491145#White Furious Ring (Sky Emperor)#
 491146#White Furious Ring (Soul Ascetic)#
 491147#Rasen Huuma's Orb-LT#
+491150#White Furious Ring (Windhawk)#
+491151#Furious Ring (Biolo)#
+491152#Furious Ring (Hyper Novice)#
 500000#IDTest weapon#
 500001#Boosting Sword#
 500003#Light Blade#
@@ -16888,6 +16918,9 @@
 500074#Muqaddas Sasyiir#
 500079#Raid Human Sword#
 500080#[Not For Sale] Blessed Knife#
+500101#Furious Rapier#
+500102#Furious Sharp Sword#
+500103#Furious White Sword#
 500139#Orrivane Imperial Sword#
 500140#Orrivane Biologic Sword#
 500141#Orrivane Hyper Sword#
@@ -17161,6 +17194,7 @@
 550121#Raid Human Stick#
 550145#Furious Soul#
 550146#Furious Spirit Stick#
+550148#Furious Stick#
 550150#Furious Specter#
 550201#Orrivane Saint Wand#
 550202#Orrivane Arch Wand#
@@ -18748,7 +18782,7 @@
 1003220#[VIP] RO CARD#
 1003221#[Festa] บัตรเชิญที่น่าสงสัย#
 1003226#Orrivane Magic Rune Fragment#
-1003291#จดหมายคัดสรร#
+1003291#จดหมายปริศนา27#
 1003292#Midgard Coin#
 1003293#Issgard Coin#
 1003338#Nebula Coin#
@@ -18770,13 +18804,16 @@
 1003383#Mables Coin#
 1003384#Baphomet'27 Guarantee Stone III#
 1003385#Baphomet'27 Guarantee Stone II#
-1003386#Baphomet'27 Guarantee Stone#
+1003386#Baphomet'27 Enchant Stone#
 1003387#[Event] เหรียญเป่ายิงฉุบ#
 1003388#[Event] Challenge Coin#
 1003389#[Event] ขนมะแม'27#
 1003390#[Event] Key of Depth#
 1003391#[Event] โคมแพะปีใหม่#
 1003392#[Event] Level 260 Gift'27 Ticket#
+1003399#Orrivane Enchant Ticket#
+1003407#Wishing Short Rope#
+1003409#Necromancer Soul#
 1100000#IDTest heal#
 1100003#Concentrated Red Syrup Potion#
 1100004#Concentrated Blue Syrup Potion#
@@ -18860,6 +18897,8 @@
 1263033#Night Market Fabre#
 1263034#Night Market Street Food#
 1263071#22th Test#
+1270029#Thorns Shadow Armor#
+1270030#Thorns Shadow Shoes#
 1270043#Talisman of Red Blue Shadow Earring#
 1270044#Talisman of Red Blue Shadow Pendant#
 1270045#Exorcism of Malicious Soul Shadow Armor#
