@@ -4647,6 +4647,7 @@
 9035#Red Deleter Egg#
 9036#[SR]Diabolic Egg#
 9037#Wanderer Egg#
+9038#Winter Maiden Egg#
 9042#Loli Ruri Egg#
 9045#[S] Whisper Egg#
 9047#[SR] Wicked Nymph Egg#
@@ -7323,6 +7324,7 @@
 20543#Costume Halloween Pumpkin Bag#
 20544#Costume Gold Shower#
 20545#Costume Christmas Tree#
+20546#Costume Back Ribbon Bell#
 20547#Costume: Whisper's Blessing#
 20548#Costume Popping Poring Aura#
 20556#Costume Aura of Night#
@@ -8998,6 +9000,16 @@
 29665#Gunslinger Stone (Middle)#
 29666#Gunslinger Stone (Lower)#
 29667#Rebellion Stone (Garment)#
+29706#Tenacity Lv. 1#
+29707#Tenacity Lv. 2#
+29708#Tenacity Lv. 3#
+29709#Tenacity Lv. 4#
+29710#Tenacity Lv. 5#
+29711#Tenacity Lv. 6#
+29712#Tenacity Lv. 7#
+29713#Tenacity Lv. 8#
+29714#Tenacity Lv. 9#
+29715#Tenacity Lv. 10#
 29727#Roaring Effect#
 31016#Decorated Evil Tree Card#
 31017#Vicious Cookie Card#
@@ -9701,6 +9713,9 @@
 106384#Aquarius Diadem Scroll#
 106397#OneOne Costume Violet Box#
 106470#Slayer Costume Scroll#
+106548#Orrivane Essence#
+106549#Orrivane Piece#
+106553#Orrivane Box#
 106601#Register Moonlight Box#
 106602#Pisces Diadem Scroll#
 106859#[NFS]Dragonic Slayer Modification Cube#
@@ -9810,6 +9825,9 @@
 108761#[NFS] Record Select Album#
 108762#Glacier Record Scroll#
 108767#Bossnia Card Box 2#
+108804#Sagittarius Scroll#
+108867#Winter Costume Box#
+108925#Christmas Costume Scroll#
 200000#IDTest Cash#
 200049#Stone Coin Package I#
 200050#Stone Coin Package II#
@@ -9935,6 +9953,11 @@
 311019#Clockwork Device (Variable Casting)#
 311020#Clockwork Device (Delay)#
 311025#Clockwork Device (CRT)#
+311384#Expert Fighter 1Lv#
+311385#Expert Fighter 2Lv#
+311386#Expert Fighter 3Lv#
+311387#Expert Fighter 4Lv#
+311388#Expert Fighter 5Lv#
 311389#Expert Magician 1Lv#
 311390#Expert Magician 2Lv#
 311391#Expert Magician 3Lv#
@@ -9955,6 +9978,7 @@
 313069#Red Star Footprint#
 313559#Panda Footprint#
 313560#Panda Color Footprint#
+313724#Melody Notes Effect#
 313738#Special Stone Garment(STR)#
 313739#Special Stone Garment(LUK)#
 313740#Special Stone Garment(DEX)#
@@ -9985,6 +10009,7 @@
 315764#Libra Gem#
 315942#Scorpio Gem#
 315944#Dice Footprints#
+315947#Sagittarius Gem#
 400020#Costume Beachball#
 400023#Drooping Thanatos's Dolor#
 400043#Fallen Angel Hairband#
@@ -9997,6 +10022,7 @@
 400129#Costume Puriku Cap#
 400148#Costume Black Dragon Style#
 400149#Costume Black Thunder#
+400157#Costume Astrologer Hat#
 400163#Costume Whale Cap#
 400188#Costume Ragnarok Festa#
 400197#Costume Sweet Chef Hat#
@@ -10048,6 +10074,7 @@
 400364#[NFS] W King Tiger Doll Hat#
 400367#Costume Lady's Feather Hat#
 400371#ROC 1st Anniversary Hat#
+400373#Costume Frozen Laurel Crown#
 400399#Bronze Crown#
 400406#Costume Sweets Captive#
 400410#Heaven Cage#
@@ -10148,6 +10175,7 @@
 400748#Costume Zhen Doll#
 400750#Khalitzburg Knight Blue Helm#
 400753#[NFS] Khalitzburg Knight Blue Helm#
+400757#Costume White Fox Hood Twin Tail#
 400760#Costume Wadjet#
 400764#Parfait V Hat#
 400765#[NFS] Parfait V Hat#
@@ -10180,6 +10208,22 @@
 401213#Costume Jaow Pirun Sra Yok#
 401244#Aquarius Diadem#
 401245#[NFS] Aquarius Diadem#
+401265#Orrivane Crown (Lord Knight)#
+401266#Orrivane Crown (Paladin)#
+401267#Orrivane Crown (Whitesmith)#
+401268#Orrivane Crown (Creator)#
+401269#Orrivane Crown (Assassin Cross)#
+401270#Orrivane Crown (Stalker)#
+401271#Orrivane Crown (High Priest)#
+401272#Orrivane Crown (Champion)#
+401273#Orrivane Crown (High Wizard)#
+401274#Orrivane Crown (Professor)#
+401275#Orrivane Crown (Sniper)#
+401276#Orrivane Crown (Clown & Gypsy)#
+401279#Orrivane Crown (Rebelion)#
+401280#Orrivane Crown (Kagerou & Oboro)#
+401281#Orrivane Crown (Super Novice)#
+401283#Costume Orrivane Crown#
 401284#Costume Wind Rune Helm#
 401288#Pisces Diadem#
 401289#[NFS] Pisces Diadem#
@@ -10213,6 +10257,8 @@
 401609#[NFS] Libra Diadem#
 401658#Scorpio Diadem#
 401659#[NFS] Scorpio Diadem#
+401690#Sagittarius Diadem#
+401691#[NFS] Sagittarius Diadem#
 410004#Gambler Seal#
 410005#Costume Magic Heir#
 410012#EXP Advicer#
@@ -10263,6 +10309,7 @@
 410220#Costume Frozen Blinking Eyes#
 410227#[NFS] Robo Eye#
 410228#Costume Tomboy Fairy#
+410229#Costume Serpent Crystal#
 410231#Costume Wonderland Tea Party#
 410236#Costume Birdcage Candle Holder#
 410237#[NFS] Bell Pigeon#
@@ -10470,7 +10517,9 @@
 420774#Costume Poporing Soap Pipe#
 420798#Costume Azure Flame Muffler#
 420887#Costume: Feather Hair#
+420909#Costume Decorated Aqua Marin#
 420940#Charm Of Leafwind#
+420974#Costume Wild Rose Wig#
 421062#Costume Cold Rose Dice#
 430001#Costume Helm of Amon Ra#
 430003#[NFS] Fancy Phantom Mask#
@@ -10700,6 +10749,7 @@
 480127#Costume Hooked Straw Hat#
 480129#Costume Triple Ice Cream#
 480131#Costume Swirling Flame#
+480136#Magic Swordsman Thanatos's Sword#
 480158#Costume Lunatic Bag#
 480162#Special Bravery Bag#
 480167#Costume Valentine Heart Stick Chocolate#
@@ -10739,6 +10789,7 @@
 480264#Costume Wing of Harmony#
 480277#[NFS] Christmas Guardian Tree#
 480280#Costume Big Ribbon Manteau (White)#
+480282#Costume Ancient Dragon Spear#
 480287#Costume Skia Doll#
 480288#Costume Dark Lord Cloak#
 480289#Costume Moonlight Bell#
@@ -10770,6 +10821,7 @@
 480393#Costume Blue Moon Loli Ruri's Crescent Moon#
 480396#Maximize Amistr Bag#
 480397#Sight Amistr Bag#
+480405#Costume Santa Teddy Bear Doll Bag#
 480407#Costume Leticia's Wings#
 480408#Costume Dragon Wings#
 480412#Fire Dragon Coat#
@@ -10798,6 +10850,7 @@
 480490#God's Spiritual Wind#
 480491#[NFS] God's Spiritual Wind#
 480494#Costume Halloween Candy Pouch#
+480501#Costume Popcorn Bucket#
 480503#Costume Stella Gratia#
 480509#Owl Baron Cloak#
 480514#[NFS] Manteau of Flame Heart#
@@ -10811,6 +10864,7 @@
 480537#[NFS] Commander Manteau#
 480555#Costume Lapine Wing#
 480559#Costume Kumamon Doll#
+480560#Costume Resurrection Bow#
 480566#Costume Wings of the Immortal Lord#
 480591#Costume Glutton Cerberus#
 480595#Costume Toothless Wings#
@@ -10838,12 +10892,14 @@
 480772#Costume Angel's Gift#
 480780#Costume Nine-Tailed Fox of Blaze#
 480783#Costume Dark Knight Cloak#
+480801#Costume Garm Baby Bag#
 480802#Costume Ancient Tao Gunka#
 480818#Costume Baby Shark Bag#
 480819#Costume Mommy Shark Bag#
 480820#Costume Daddy Shark Bag#
 480821#Costume Grandma Shark Bag#
 480822#Costume Grandpa Shark Bag#
+480865#Costume Window of Contemplation#
 480876#Kumamon Doll#
 480879#Costume Wings of Arrogant Thanatos#
 480880#Capricorn Manteau#
@@ -11025,6 +11081,8 @@
 491121#Ring of Experience 7 Day#
 491140#Scorpio Ring#
 491141#[NFS] Scorpio Ring#
+491153#Sagittarius Ring#
+491154#[NFS] Sagittarius Ring#
 500000#IDTest weapon#
 500001#Boosting Sword#
 500003#Light Blade#
@@ -11205,6 +11263,8 @@
 700128#Capricorn Thief Bow#
 700129#[NFS] Capricorn Thief Bow#
 700136#[NFS] Awakened Narcissus Bow#
+700149#Sagittarius Hunter Bow#
+700150#[NFS] Sagittarius Hunter Bow#
 800000#IDTest gun#
 800002#Awakened Crimson Rose#
 800005#Eden Group Gunslinger Revolver#
@@ -11269,7 +11329,7 @@
 1000836#[Event] Dragonica Certificate#
 1000875#Valhalla Idol Effect (Middle)#
 1000896#Glacier Record Coin#
-1000923#Scorpio Coin#
+1000923#Sagittarius Coin#
 1000965#[Holy] Empty Bottle#
 1001069#Baby Camellia Effect (Upper)#
 1001139#Flame Essence#
@@ -11302,6 +11362,7 @@
 1001886#Kung Fu Panda Collaboration Coin#
 1001908#Panda Footprint (Garment)#
 1001909#Panda Color Footprint (Garment)#
+1001927#Melody Notes Effect (Lower)#
 1001951#Special Stone Garment(STR)#
 1001952#Special Stone Garment(LUK)#
 1001953#Special Stone Garment(DEX)#
@@ -11338,6 +11399,16 @@
 1002563#Ragnarok Festa Stone DEX (Upper)#
 1002564#Ragnarok Festa Stone LUK (Upper)#
 1002642#Operation Phoenix Footprints (Garment)#
+1002665#Somchai's Steel Fragment#
+1002666#Nim's Shining Object#
+1002667#Mulila's Thread Fragment#
+1002668#Ratcha's Toy Part#
+1002669#Ancient Shrine Moving Ticket#
+1002670#Bio Laboratory 4F Moving Ticket#
+1002671#Magma Dungeon 3F Moving Ticket#
+1002672#Abyss Glast Heim 1st Moving Ticket#
+1002792#Orrivane Fragment#
+1002793#Orrivane Jewel#
 1002796#God Furnace#
 1002797#God Hammer#
 1002802#Moon Rune#
