@@ -10844,6 +10844,7 @@
 31761#C Back Signon Blue (Middle)#
 31766#Costume Peony Hair Ornament#
 31783#Costume Doram Balloon#
+31784#Costume Experimental Goat Cap#
 31789#Costume Turkey Hat#
 31797#Costume Shih Tzu Hair#
 31798#Costume Baby Panda#
@@ -14832,6 +14833,7 @@
 400151#Thanos Fighter Helmet-LT#
 400152#Smokie Transformation Leaf-LT#
 400154#Survivor's Circlet-LT#
+400157#Costume Astrologer's Cap#
 400160#Costume Wave Noodle#
 400163#Costume Whale Cap#
 400171#Costume Angel Feather#
@@ -15087,6 +15089,7 @@
 400960#Heroic Hairband (Biolo)#
 400961#Heroic Hairband (Meister) - LT#
 400962#Heroic Hairband (Biolo) - LT#
+400965#Costume Divine Veil#
 401013#Costume Kingdom Crown#
 401086#Midgard Headgear of the Sun God#
 401113#Costume Snow Rune Helm#
@@ -15282,6 +15285,7 @@
 410389#Ear of Flame#
 410390#Ear of Soul#
 410391#Ear of Abyss#
+410395#Costume Sun God Poring#
 410397#Costume DoughKun#
 410399#Costume Capybara#
 410431#[5th] Angel Spirit Mask (Melee)#
@@ -15316,6 +15320,7 @@
 410643#Little Garden-LT#
 410644#Floating Ball-LT#
 410657#Eye of Necromancer#
+410659#Costume Azure Dragon #
 410664#Costume Giant Panda#
 410665#Costume Cons of Emoji#
 410680#Costume Angler Dream#
@@ -15563,6 +15568,7 @@
 420909#Costume Decorated Aqua Marin#
 420930#Snow Aura-LT#
 420943#Adam's Apple In Mouth-LT#
+420974#Costume Wild Rose Wig#
 420978#Vicious Mind Aura-AD#
 421062#Costume Cold Rose Dice#
 421081#Baphomet Depth'27 Hankie#
@@ -16326,6 +16332,7 @@
 480772#Costume Angel's Gift#
 480780#Costume Nine-Tailed Fox of Blazing Crimson Flames#
 480783#Costume Dark Knight Cloak#
+480801#Costume Hatii Baby Backpack#
 480802#Costume Ancient Tao Gunka#
 480818#Costume Baby Shark Bag#
 480819#Costume Mommy Shark Bag#
