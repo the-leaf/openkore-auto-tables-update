@@ -9188,6 +9188,7 @@
 31620#Costume Snow Fox#
 31624#Costume Meow Lover#
 31625#Costume Protect Cloth#
+31626#Costume Fluffy Wings#
 31628#Costume Dokebi Cap#
 31661#Costume Alphonse Helmet#
 31667#Costume Poring Beret#
@@ -9315,6 +9316,8 @@
 100330#Trumpet Shell Modification Cube#
 100331#Barbed Wire Whip K Modification Cube#
 100361#Meteor Striker Modification Cube#
+100362#Madogum Modification Cube#
+100363#Fatalist Modification Cube#
 100371#Homunculus Tablet#
 100379#Chilling Cane Modification Cube#
 100390#Ray Knuckle Modification Cube#
@@ -9671,7 +9674,7 @@
 105492#Eddga New Era Buff#
 105505#Holgren's Shadow Refine Hammer#
 105531#Inventory Gym Box#
-105532#Starter Package 2025 I#
+105532#Starter Package#
 105555#Hunter’s Destiny Scroll#
 105618#Golden Card Album#
 105649#Arcane Eye Scroll#
@@ -9828,6 +9831,11 @@
 108804#Sagittarius Scroll#
 108867#Winter Costume Box#
 108925#Christmas Costume Scroll#
+108976#Last Glory Scroll#
+108986#[NFS] Madogum Modification Cube#
+108987#[NFS] Fatalist Modification Cube#
+108992#New Year27 Select Pack#
+108993#New Year27 Select Pack#
 200000#IDTest Cash#
 200049#Stone Coin Package I#
 200050#Stone Coin Package II#
@@ -10361,6 +10369,7 @@
 410373#Gryphon Ears#
 410374#[NFS] Gryphon Ears#
 410382#Odin Mask#
+410384#Costume Blinking White Sand Eyes#
 410399#Costume Capybara#
 410440#Costume Toothless Doll#
 410458#Costume Divine Twinkling#
@@ -11102,6 +11111,8 @@
 510001#Boosting Dagger#
 510002#Boosting Nindo#
 510006#Fatalist#
+510019#Awakened Madogum#
+510020#Awakened Fatalist#
 510067#[NFS] Kiri no Tsuyu#
 510068#[NFS] Surudoi Kaze#
 510070#Blessed Knife#
@@ -11120,6 +11131,8 @@
 510210#[NFS] Awakened Blessed Knife #
 510219#Awakened Fortune Fang Dagger #
 510220#[NFS] Awakened Fortune Fang Dagger #
+510243#[NFS] Awakened Madogum#
+510244#[NFS] Awakened Fatalist#
 520000#Boosting Axe#
 520032#Raid Human Axe#
 520039#Raid Ocean Axe#
@@ -11430,7 +11443,7 @@
 1003219#[Festa] บัตรเชิญปริศนา#
 1003220#[VIP] RO CARD#
 1003221#[Festa] บัตรเชิญที่น่าสงสัย#
-1003225#5th Anniversary Coin#
+1003225#Last Glory Coin#
 1003285#5th Pet Anniversary Ticket#
 1003307#Enchant Stone (Battle Pass)#
 1003308#Ancient Guarantee Enchant Ticket#
