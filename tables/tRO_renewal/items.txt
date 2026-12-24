@@ -9247,6 +9247,8 @@
 24913#Crescive Shadow Shoes#
 24940#Explosive Shadow Earring#
 24941#Explosive Shadow Pendant#
+24946#Thunder Buster Shadow Armor#
+24947#Thunder Buster Cannon Shadow Shoes#
 24952#Explosion Shadow Earring#
 24953#Explosion Shadow Pendant#
 25000#SP Absorption Stone (Upper)#
@@ -12499,6 +12501,10 @@
 108810#Destiny Medium Bag#
 108811#Destiny Small Bag#
 108812#Mystical Pass Shadow Refine Hammer#
+108931#2027 New Year Scroll#
+108932#Re-Dim Glacier Armor Tuning Mod#
+108933#+11 [A] Dim Glacier Selection Crystal#
+108934#EvtnpcboxM2TH#
 200000#IDTest Cash#
 200049#Stone Coin Package I#
 200050#Stone Coin Package II#
@@ -15017,6 +15023,7 @@
 400610#Furious Crown (Sky Emperor)#
 400628#Furious Crown (Dragon Knight)#
 400629#Furious Crown (Abyss Chaser)#
+400630#Furious Crown (Spirit Handler)#
 400651#Furious Crown (Shadow Cross)#
 400652#Furious Crown (Shinkiro & Shiranui)#
 400656#Costume White Khalitzburg Knight Helm#
@@ -16871,6 +16878,9 @@
 491150#White Furious Ring (Windhawk)#
 491151#Furious Ring (Biolo)#
 491152#Furious Ring (Hyper Novice)#
+491156#Furious Ring (Spirit Handler)#
+491157#White Furious Ring (Biolo)#
+491158#White Furious Ring (Hyper Novice)#
 500000#IDTest weapon#
 500001#Boosting Sword#
 500003#Light Blade#
@@ -17199,6 +17209,8 @@
 550118#Muqaddas Sharman#
 550119#Muqaddas Kharawasu#
 550121#Raid Human Stick#
+550143#Furious Foxtail#
+550144#Furious Foxtail Model#
 550145#Furious Soul#
 550146#Furious Spirit Stick#
 550148#Furious Stick#
@@ -18819,8 +18831,10 @@
 1003391#[Event] โคมแพะปีใหม่#
 1003392#[Event] Level 260 Gift'27 Ticket#
 1003399#Orrivane Enchant Ticket#
+1003406#[Event] Nebula Gift#
 1003407#Wishing Short Rope#
 1003409#Necromancer Soul#
+1003413#Xmas Ticket#
 1100000#IDTest heal#
 1100003#Concentrated Red Syrup Potion#
 1100004#Concentrated Blue Syrup Potion#
@@ -18914,6 +18928,8 @@
 1270082#Stab Shadow Shoes#
 1270085#Flame Bomb Shadow Armor#
 1270086#Flame Bomb Shadow Shoes#
+1270089#Double Blow Shadow Armor#
+1270090#Double Blow Shadow Shoes#
 1270127#Limit Break Shadow Earring#
 1270128#Limit Break Shadow Pendant#
 1270142#Nebula Melee Shadow Weapon#
